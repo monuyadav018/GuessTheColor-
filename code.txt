@@ -1,0 +1,40 @@
+// const colorCodeContainer = document.getElementById('color-code');
+// let randomColor = null;
+// let score = 0;
+// const optionContainer = document.getElementById('options-container');
+
+// // this function will generate random number
+// function generateRandomNumberBetween(min, max) {
+//     return min + Math.floor(Math.random() * (max - min + 1));
+// }
+
+// function generateRandomRGB() {
+//     const red = generateRandomNumberBetween(0, 255);
+//     const green = generateRandomNumberBetween(0, 255);
+//     const blue = generateRandomNumberBetween(0, 255);
+//     return `rgb(${red},${green},${blue})`;
+// }
+
+// function validateResult(el) {
+//     // console.log(el.target); 
+//     const selectedColor = el.target.style.backgroundColor;
+//     console.log(selectedColor === randomColor);
+// }
+
+// // STARTING THE GAME 
+// function startGame() {
+//     randomColor = generateRandomRGB();
+//     colorCodeContainer.innerText = randomColor;
+//     const ansIndex = generateRandomNumberBetween(0, 5);
+//     // generating options 
+//     for (let i = 0; i < 6; i++) {
+//         const div = document.createElement('div');
+//         div.addEventListener('click', validateResult);
+//         div.style.backgroundColor = i === ansIndex ? randomColor : generateRandomRGB();
+//         optionContainer.append(div);
+
+//     }
+
+// }
+
+// window.addEventListener('load', () => startGame());
